@@ -15,7 +15,9 @@ webapp 上模拟下拉更新的代码最知名的是iscroll，下载试用，无
 
 ##支持中文
 在index.html <head>中增加
-> <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/> 手机上中文可以显示了。
+> \<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/> 
+
+手机上中文可以显示了。
 
 ##然后
 网络通信也许不会太难，但是对图表的进一步定制，看来很不容易。js 基础知识欠缺呀。
