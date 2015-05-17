@@ -1,6 +1,6 @@
 
 
-第一部分：Http协议
+# 第一部分：Http协议
 
 类似于电子邮件的格式：
 邮件头：发件人，收件人，标题
@@ -14,7 +14,7 @@ Body ：类似于邮件正文
 服务器收到客户端HEADER请求，根据HEADER里的信息，发送Body/网页源代码给客户端，客户端浏览器按接收到的源代码生成网页
 
 
-第二部分：WSGI 接口&Bottle 框架
+# 第二部分：WSGI 接口&Bottle 框架
 
 
 如上客户端和服务器的交流可以 比喻为 杨子荣/客户端  拜山门/提交Header， 找座山雕/服务器 拿地图/Body 。
@@ -33,7 +33,7 @@ Header里的信息就是杨子荣要回答的各种切口
 这个说明手册的名字，就是BOTTLE框架
 
 
-第三部分 bottle框架安装流程：
+# 第三部分 bottle框架安装流程：
 
 上传bottle.py 文件/切口说明手册 进SAE appliction目录
 建立app.py文件/大当家发布命令用的手谕,如下是代码例子：
@@ -58,7 +58,7 @@ from bottle import Bottle, run/ 告诉wsgi去找一个叫bottle的册子，要�
 app = Bottle() / app就是指Bottle()这一页
 application = sae.create_wsgi_app(app) / 踹二当家屁股一脚，现在去照着Bottle干活
 
-第四部分 SAE的坑：
+# 第四部分 SAE的坑：
 
 bottle对wsgi的具体操作已写入bottle.py，app.py 文档里无需再写
 只要用 application = sae.create_wsgi_app(app) 说明并启动wsgi即可
