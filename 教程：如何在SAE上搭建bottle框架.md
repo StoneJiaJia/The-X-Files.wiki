@@ -35,7 +35,8 @@ Header里的信息就是杨子荣要回答的各种切口
 
 # 第三部分 bottle框架安装流程：
 
-上传bottle.py 文件/切口说明手册 进SAE appliction目录
+上传bottle.py 文件/切口说明手册 进SAE appliction目录  
+
 建立app.py文件/大当家发布命令用的手谕,如下是代码例子：
 
  
@@ -54,7 +55,8 @@ application = sae.create_wsgi_app(app)
 
 语句说明：
 
-from bottle import Bottle, run/ 告诉wsgi去找一个叫bottle的册子，要用到Bottle, run这两页
+from bottle import Bottle, run/ 告诉wsgi去找一个叫bottle的册子，要用到Bottle, run这两页  
+
 app = Bottle() / app就是指Bottle()这一页
 application = sae.create_wsgi_app(app) / 踹二当家屁股一脚，现在去照着Bottle干活
 
