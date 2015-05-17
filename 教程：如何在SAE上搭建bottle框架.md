@@ -58,6 +58,7 @@ application = sae.create_wsgi_app(app)
 from bottle import Bottle, run/ 告诉wsgi去找一个叫bottle的册子，要用到Bottle, run这两页  
 
 app = Bottle() / app就是指Bottle()这一页
+
 application = sae.create_wsgi_app(app) / 踹二当家屁股一脚，现在去照着Bottle干活
 
 # 第四部分 SAE的坑：
