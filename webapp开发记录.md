@@ -6,7 +6,8 @@
 
 引入 jq mobile。下载jq mobile，并同时下载jquery.js。安放到www/下，拷贝一个使用了jq mobile的网页，替换成www/index.html，并将内部对jq mobile的引用替换为 www/ 下 jq mobile 和 jq 的实际位置。生成app，可以成功运行。
 
+##引入图表
 引入 highchart。使用highchart自带的 bar graph 的例子，修改对 highchart 库的引用位置， 替换 www/index.html ，生成 app， 可以运行。 为了展示效果，对其中的js略作修改，改成针对图书的样子，成功运行。
 
-##然后
-开始比较有挑战的工作：网络接口，下拉更新，越发感觉不懂基本语言原理，难以前进了。
+##下拉更新
+webapp 上模拟下拉更新的代码最知名的是iscroll，下载试用，无法作用于图表区域。后来发现 [scrollz](https://github.com/zippy1978/jquery.scrollz) 支持 jquery ，也支持 JQ Mobile ，试用后上手也容易。胡乱尝试能够对图表下拉更新，但是网络连接部分涉及 AJAX，稍作修改连接失败。
