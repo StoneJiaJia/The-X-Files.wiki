@@ -19,5 +19,19 @@ webapp 上模拟下拉更新的代码最知名的是iscroll，下载试用，无
 
 手机上中文可以显示了。
 
-##然后
-网络通信也许不会太难，但是对图表的进一步定制，看来很不容易。js 基础知识欠缺呀。
+##网络访问
+实例代码中使用AJAX：
+> $.ajax({  
+> type: "GET",  
+> url: protocol + '//ajax.googleapis.com/ajax/services/feed/load?v=1.0&num=1000&callback=?&q=' + encodeURIComponent(url),
+> dataType: 'json',  
+> ...  
+> })  
+
+AJAX 的异步网络访问控制可以参考[这里](http://www.jb51.net/article/28589.htm)
+$ 在 JQuery 中的奇葩用法可以参考[这里](http://www.jb51.net/article/21660.htm)
+真正的坑在于，当我把URL修改为 SAE 的地址，访问失败了。Chrome 调试器的错误信息为：
+> XMLHttpRequest cannot load http://xxx. No'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'null' is therefore not allowed access.  
+
+涉及所谓的跨域访问的问题，几篇重要的参考资料。[这里](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS),[这里](http://www.html5rocks.com/en/tutorials/cors/),[这里](http://twlidong.github.io/blog/2013/12/22/kua-yuan-zi-yuan-gong-xiang-cross-origin-resource-sharing-cors/)  
+发现是，示例地址就没问题，试验发现，如果dataType 不是 json 类型，示例地址也会出错，就是说 json 可以绕开次问题？另外的问题是，用浏览器正常访问一个网页，应该也没有 Access-Control-Allow-Origin ，所以这个问题只存在于AJAX？
