@@ -80,5 +80,5 @@ Python中默认的编码格式是ASCII格式，所以在没修改编码格式时
 
 SyntaxError: Non-ASCII character '\xe4' in file test.py on line 3, but no encoding declared; see http://www.python.org/peps/pep-0263.html for details
 
-解决办法：在需要显示汉字的python文件中，在第一行或者第二行加上注释：#coding: utf-8 , 告诉python本文件内有汉子
+解决办法：在需要显示汉字的python文件中，在第一行或者第二行加上注释：#coding: utf-8 , 告诉python本文件内有汉字
 更多细节请阅读python官方说明文档：http://www.python.org/dev/peps/pep-0263/
