@@ -65,6 +65,7 @@ application = sae.create_wsgi_app(app) / 踹二当家屁股一脚，现在去照
 
 # 第四部分 SAE的坑：
 
+## 第一个
 bottle对wsgi的具体操作已写入bottle.py，app.py 文档里无需再写
 只要用 application = sae.create_wsgi_app(app) 说明并启动wsgi即可
 
@@ -72,3 +73,12 @@ bottle对wsgi的具体操作已写入bottle.py，app.py 文档里无需再写
 新手不看bottle.py代码没法理解为什么bottle完全依赖wsgi，app.py里又不用写wsgi操作语句
 如果看，bottle.py里又有三千多行代码，新手一打开就晕菜了
 所以这个坑有点麻烦
+
+## 第二个
+Python中默认的编码格式是ASCII格式，所以在没修改编码格式时不能正确打印汉字
+如果没修改直接运行python代码就会发现有如下提示 
+
+SyntaxError: Non-ASCII character '\xe4' in file test.py on line 3, but no encoding declared; see http://www.python.org/peps/pep-0263.html for details
+
+解决办法：在需要显示汉字的python文件中，在第一行或者第二行加上注释：#coding: utf-8 , 告诉python本文件内有汉子
+更多细节请阅读python官方说明文档：http://www.python.org/dev/peps/pep-0263/
