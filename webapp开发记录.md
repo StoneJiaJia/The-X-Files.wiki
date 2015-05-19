@@ -36,3 +36,6 @@ $ 在 JQuery 中的奇葩用法可以参考[这里](http://www.jb51.net/article/
 
 涉及所谓的跨域访问的问题，几篇重要的参考资料。[这里](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS),[这里](http://www.html5rocks.com/en/tutorials/cors/),[这里](http://twlidong.github.io/blog/2013/12/22/kua-yuan-zi-yuan-gong-xiang-cross-origin-resource-sharing-cors/)  
 发现示例地址就没问题，试验发现，如果dataType 不是 json 类型，示例地址也会出错，就是说 json 可以绕开次问题？另外的问题是，用浏览器正常访问一个网页，应该也没有 Access-Control-Allow-Origin ，所以这个问题只存在于AJAX？
+
+一种服务器端解决方法见这里：http://stackoverflow.com/questions/10143093/origin-is-not-allowed-by-access-control-allow-origin
+@大猫
