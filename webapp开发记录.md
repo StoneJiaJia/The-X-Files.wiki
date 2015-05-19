@@ -3,6 +3,7 @@
 ##建立 Mobile 项目
 安装 html+js --> webapp 部署工具： 一开始以为是 phonegap，后来知道 phonegap 已经卖给 adobe ，核心的开源代码以 cordova 行世。
 使用 cordova 直接就可以创建一个 webapp，打开后是 cordova 默认页面，这个页面位于 www/index.html ，因此，剩下的开发工作就聚焦于 index.html。  
+cordova的相关概念，安装等写在[这里](https://github.com/cp4/pythoncamp0/blob/master/source/part4/webapp_phonegap.md) phonegap 相关内容已经不再适用，但可以参考，概念上，把phonegap 替换成 cordova 就可以了。
 
 ##使用JQ Mobile
 引入 jq mobile。下载jq mobile，并同时下载jquery.js。安放到www/下，拷贝一个使用了jq mobile的网页，替换成www/index.html，并将内部对jq mobile的引用替换为 www/ 下 jq mobile 和 jq 的实际位置。生成app，可以成功运行。
@@ -34,4 +35,4 @@ $ 在 JQuery 中的奇葩用法可以参考[这里](http://www.jb51.net/article/
 > XMLHttpRequest cannot load http://xxx. No'Access-Control-Allow-Origin' header is present on the requested resource. Origin 'null' is therefore not allowed access.  
 
 涉及所谓的跨域访问的问题，几篇重要的参考资料。[这里](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS),[这里](http://www.html5rocks.com/en/tutorials/cors/),[这里](http://twlidong.github.io/blog/2013/12/22/kua-yuan-zi-yuan-gong-xiang-cross-origin-resource-sharing-cors/)  
-发现是，示例地址就没问题，试验发现，如果dataType 不是 json 类型，示例地址也会出错，就是说 json 可以绕开次问题？另外的问题是，用浏览器正常访问一个网页，应该也没有 Access-Control-Allow-Origin ，所以这个问题只存在于AJAX？
+发现示例地址就没问题，试验发现，如果dataType 不是 json 类型，示例地址也会出错，就是说 json 可以绕开次问题？另外的问题是，用浏览器正常访问一个网页，应该也没有 Access-Control-Allow-Origin ，所以这个问题只存在于AJAX？
