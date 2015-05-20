@@ -21,5 +21,6 @@ http://stackoverflow.com/questions/20839679/native-web-app-with-phonegap-jquery-
 
 http://www.infoq.com/cn/articles/hybrid-app-development-combat
 
+http://stackoverflow.com/questions/5063117/choosing-mobile-web-html5-framework?rq=1
 
 
