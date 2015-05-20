@@ -23,4 +23,26 @@ http://www.infoq.com/cn/articles/hybrid-app-development-combat
 
 http://stackoverflow.com/questions/5063117/choosing-mobile-web-html5-framework?rq=1
 
+http://www.hongkiat.com/blog/mobile-frameworks/
+
+
+
+
+#########乱入
+页面更新操作
+http://stackoverflow.com/questions/8991774/jquery-mobile-pull-to-refresh-list-view
+
+http://stackoverflow.com/questions/5404839/how-can-i-refresh-a-page-with-jquery?rq=1
+
+http://demos.jquerymobile.com/1.0a1/experiments/api-viewer/docs/slideDown/index.html
+
+http://stackoverflow.com/questions/9526647/check-if-connected-to-a-network-jquery
+
+完整的webapp开发教程
+
+http://www.codeproject.com/Articles/579532/Building-an-iPhone-App-using-jQuery-Mobile
+
+http://www.hongkiat.com/blog/build-websites-apps-jquery-mobile/
+
+http://www.yixieshi.com/ucd/15514.html
 
