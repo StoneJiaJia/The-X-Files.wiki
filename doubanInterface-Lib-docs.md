@@ -34,6 +34,8 @@ doubanInterface 类含有如下方法：
 返回结果片段：  
 > [{'book_name': 'Rise of the Robots', 'book_id': '26312794'}, {'book_name': '\xe7\xa7\x91\xe5\xad\xa6\xe4\xb8\x8e\xe6\x96\xb9\xe6\xb3\x95', 'book_id': '5373898'}, {'book_name': '\xe5\x88\x9b\xe9\x80\xa0\xe5\x8a\x9b\xe6\x89\x8b\xe5\x86\x8c', 'book_id': '1487698'}, {'book_name': '\xe4\xbd\x9c\xe5\xae\xb6\xe4\xb9\x8b\xe6\x97\x85', 'book_id': '6851810'}, {'book_name': 'The Science of Interstellar', 'book_id': '26253662'}, {'book_name': 'Exponential Organizations', 'book_id': '26270817'}, {'book_name': '\xe7\xa1\x85\xe8\xb0\xb7\xe4\xbc\x98\xe5\x8a\xbf', 'book_id': '1059751'}, {'book_name': '\xe5\x8c\xba\xe5\x9f\x9f\xe8\xb4\xa2\xe5\xaf\x8c', 'book_id': '1223043'}, {'book_name': 'Bold', 'book_id': '26326498'}, {'book_name': '\xe8\x9d\x97\xe8\x99\xab\xe4\xb8\x8e\xe8\x9c\x9c\xe8\x9c\x82', 'book_id': '25967509'}, {'book_name': 'Abundance', 'book_id': '10352395'}, {'book_name': 'Join the Club', 'book_id': '6047885'}, {'book_name': 'Be the Change', 'book_id': 
 ......
+
+
 ###get_member_booklist(member_id, list_type = 'wish')
 ####获取阳志平老师的“在读”书列表
     import doubanInterface
