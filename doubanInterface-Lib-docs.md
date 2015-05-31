@@ -89,3 +89,9 @@ doubanInterface 类含有如下方法：
 返回结果片段：  
 > {u'rating': {u'max': 10, u'numRaters': 2, u'average': u'0.0', u'min': 0}, u'subtitle': u'', u'pubdate': u'2015-3', u'image': u'http://img6.douban.com/mpic/s28023092.jpg', u'binding': u'', u'images': {u'small': u'http://img6.douban.com/spic/s28023092.jpg', u'large': u'http://img6.douban.com/lpic/s28023092.jpg',
 ......
+
+#依赖库
+re         #用于正则表达式匹配
+urllib2    #用于对网页的抓取
+json       #用于json和字典之间的转换
+time       #用于延迟
