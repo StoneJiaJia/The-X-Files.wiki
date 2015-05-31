@@ -91,7 +91,7 @@ doubanInterface 类含有如下方法：
 ......
 
 #依赖库
-re         #用于正则表达式匹配
-urllib2    #用于对网页的抓取
-json       #用于json和字典之间的转换
-time       #用于延迟
+re         #用于正则表达式匹配  
+urllib2    #用于对网页的抓取  
+json       #用于json和字典之间的转换  
+time       #用于延迟  
