@@ -34,3 +34,6 @@
 #### 问题 2:
  * 技术突破，找到相应代码。
  * 放弃跳转链接，直接柱状图。
+
+使用Chrome进行js调试
+[https://github.com/CN-Chrome-DevTools/CN-Chrome-DevTools/blob/master/md/Reference/shortcuts.md](https://github.com/CN-Chrome-DevTools/CN-Chrome-DevTools/blob/master/md/Reference/shortcuts.md)
